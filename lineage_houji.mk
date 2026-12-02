@@ -22,9 +22,9 @@ PRODUCT_MODEL := 23127PN0CG
 PRODUCT_MANUFACTURER := xiaomi
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc=$(call normalize-path-list, "houji houji 16 BP2A.250605.031.A3 OS3.0.301.0.WNCMIXM release-keys")
+    BuildDesc=$(call normalize-path-list, "houji houji 17 CP2A.260605.016 OS4.0.2.0.XNCCNXM release-keys")
 
-BUILD_FINGERPRINT := Xiaomi/houji/houji:16/BP2A.250605.031.A3/OS3.0.301.0.WNCMIXM:user/release-keys
+BUILD_FINGERPRINT := Xiaomi/houji/houji:17/CP2A.260605.016/OS4.0.2.0.XNCCNXM:user/release-keys
 
 # GMS
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
